@@ -8,7 +8,7 @@ El objetivo de este laboratorio fue familiarizarse con los conceptos básicos de
 
 ## Desarrollo
 
-Durante la clase, seguimos los pasos indicados para trabajar con Git localmente y posteriormente integrar con un repositorio remoto en GitHub. A continuación, detallo cada paso realizado, incluyendo los comandos utilizados y una explicación de los mismos. Como ya tenía experiencia previa con Git, muchos de estos conceptos me resultaron familiares, pero el laboratorio me permitió reforzarlos y aprender específicamente sobre la creación de repositorios remotos directamente desde la terminal, ya que anteriormente siempre había trabajado clonando repositorios existentes desde GitHub.
+Durante la realización del laboratorio, seguí los pasos indicados para trabajar con Git localmente y posteriormente integrar con un repositorio remoto en GitHub. A continuación, detallo cada paso realizado, incluyendo los comandos utilizados y una explicación de los mismos. Como ya tenía experiencia previa con Git, muchos de estos conceptos me resultaron familiares, pero el laboratorio me permitió reforzarlos y aprender específicamente sobre la creación de repositorios remotos directamente desde la terminal, ya que anteriormente siempre había trabajado clonando repositorios existentes desde GitHub.
 
 ### 1. Inicializar un Repositorio Local
 - **Descripción**: Se creó una carpeta dedicada para el laboratorio en la computadora. Luego, se abrió una terminal y se navegó a esa carpeta para inicializar un repositorio Git.
@@ -62,13 +62,14 @@ Durante la clase, seguimos los pasos indicados para trabajar con Git localmente 
 - **Explicación**: `git remote add origin <URL_del_repositorio>` agrega el repositorio remoto como "origin". `git push -u origin main` sube los commits del branch `main` al repositorio remoto y establece el upstream para futuros pushes.
 - **Resultado**: Los cambios locales se subieron a GitHub, sincronizando el repositorio local con el remoto.
 
-*Nota*: Las capturas de pantalla de los comandos ejecutados y sus resultados se incluyen en los anexos para ilustrar visualmente cada paso.
+*Nota*: Las capturas de pantalla de los comandos ejecutados y sus resultados se incluyen en los anexos.
 
 ## Conclusiones
 
 Durante este laboratorio, reforcé mis conocimientos previos sobre Git, ya que ya tenía experiencia con comandos básicos como `init`, `add`, `commit`, `branch`, `checkout` y `merge`. Sin embargo, el aspecto más valioso que aprendí fue el manejo de repositorios remotos directamente desde la terminal, específicamente la creación y configuración de un repositorio en GitHub sin clonarlo previamente. Anteriormente, siempre había trabajado clonando repositorios existentes, por lo que este enfoque me permitió entender mejor el flujo completo de integración local-remota.
 
-En cuanto a dificultades, no encontré obstáculos significativos debido a mi experiencia previa, pero sí noté la importancia de recordar la sintaxis exacta de comandos como `git push -u origin main` para establecer el upstream correctamente. Esto se resolvió revisando la documentación de Git y practicando en el laboratorio. En general, el laboratorio me ayudó a consolidar buenas prácticas en el control de versiones y me preparó mejor para colaboraciones en proyectos reales.
+En cuanto a dificultades, no encontré obstáculos significativos gracias a mi experiencia previa, pero sí noté lo importante que es recordar la sintaxis exacta de comandos como `git push -u origin main`, que permiten vincular mi rama local con la remota de manera correcta. Esto lo resolví revisando la documentación de Git y practicando en el laboratorio. En general, la práctica me ayudó a consolidar buenas rutinas en el uso de control de versiones y me preparó mejor para colaborar en proyectos reales.
+
 
 ## Anexo
 
