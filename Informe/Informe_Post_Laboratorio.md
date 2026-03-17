@@ -74,9 +74,8 @@ En cuanto a dificultades, no encontré obstáculos significativos debido a mi ex
 
 **Imagen 1:** Captura de pantalla mostrando los comandos Git ejecutados durante la inicialización del repositorio local, agregado de archivos, commits, exploración del historial y trabajo con branches.
 
-![alt text](image-1.png)
-
+![alt text](../Informe//Imagenes/image-1.png)
 
 **Imagen 2:** Captura de pantalla mostrando los comandos Git para conectar y subir cambios a un repositorio remoto en GitHub.
 
-![alt text](image-2.png)
+![alt text](../Informe//Imagenes/image-2.png)
